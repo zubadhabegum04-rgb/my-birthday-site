@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday 🎂</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+
+    h1 {
+      font-size: 3em;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      max-width: 500px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 10px;
+      background: #ff6f91;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff3f6c;
+    }
+
+    .hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎉 Happy Birthday Bestie! 🎉</h1>
+  <p>I made this just for you 💖</p>
+
+  <div class="card">
+    <h2>Question 1 😄</h2>
+    <p>Are you ready for the BEST birthday ever?!</p>
+    <button onclick="nextQuestion(1)">YESSS 🔥</button>
+  </div>
+
+  <div class="card hidden" id="q2">
+    <h2>Question 2 🎁</h2>
+    <p>Do you know how awesome you are?</p>
+    <button onclick="nextQuestion(2)">OF COURSE 😎</button>
+  </div>
+
+  <div class="card hidden" id="q3">
+    <h2>Question 3 😂</h2>
+    <p>Who is the best friend ever?</p>
+    <button onclick="showFinal()">ME 😏</button>
+  </div>
+
+  <div class="card hidden" id="final">
+    <h2>🎂 Surprise 🎂</h2>
+    <p>You deserve all the happiness in the world 💕</p>
+    <p>Thanks for being my best friend 🥹</p>
+    <h3>LOVE YOU ❤️</h3>
+  </div>
+
+  <script>
+    function nextQuestion(num) {
+      document.getElementById("q" + (num + 1)).classList.remove("hidden");
+    }
+
+    function showFinal() {
+      document.getElementById("final").classList.remove("hidden");
+    }
+  </script>
+
+</body>
+</html>
